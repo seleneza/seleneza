@@ -1,21 +1,24 @@
 # Executive Business Partner
 ### Executive Operations & Special Projects
 
-I work alongside founders and leaders of SMEs and startups to turn complex operational needs into clear processes, dependable follow-through and practical tools.
+I work directly with founders and leaders of SMEs and startups as a hands-on business partner, taking ownership of complex operational problems and special projects they do not have time to address.
 
-My work combines executive support, process improvement and hands-on implementation. I connect scattered information, simplify recurring work and build reporting that helps people decide what to do next.
+I analyse how the business works, identify bottlenecks and unnecessary work, and carry improvements through to implementation—from clearer processes and better reporting to practical automation and selective AI.
 
-**This GitHub profile is the technical evidence behind my business work.** The case studies show how I approach a problem, construct a solution and make its behaviour reviewable.
+My aim is to free up time, reduce avoidable errors and give leaders clearer visibility and control over their operations.
+
+**This GitHub portfolio provides technical evidence of that work.** Each case study connects a business problem with the solution I built and the outcomes or limitations I can substantiate.
 
 ## Explore the case studies
 
 | Business need | What I built | Explore |
 |---|---|---|
-| Make operational information actionable | A local dashboard with deterministic classification, topic timelines and human review | [Live demo](https://seleneza.github.io/local-operations-dashboard/demo/) · [Code & case study](https://github.com/seleneza/local-operations-dashboard) |
-| Consolidate information spread across channels | A local collection and consolidation workflow that preserves sources and supports reviewable links | [Code & offline demonstration](https://github.com/seleneza/local-information-hub) |
-| Improve recurring returns reporting within existing team habits | An Excel workflow using Power Query, pivot reporting, product lookups and year comparisons | [Live demo](https://seleneza.github.io/excel-returns-control/demo.html) · [Case study](https://github.com/seleneza/excel-returns-control) |
-| Monitor and control a running system remotely | Telegram commands, scheduled reports and event alerts drawn from an existing bot | [Live demo](https://seleneza.github.io/telegram-operations/demo.html) · [Code & case study](https://github.com/seleneza/telegram-operations) |
-| Coordinate a complex automated decision pipeline | A Python bot architecture with data capture, filtering, ranking, revalidation, concurrent monitoring and persisted state | [Live demo](https://seleneza.github.io/bot-system-architecture/) · [Architecture & code](https://github.com/seleneza/bot-system-architecture) |
+| Reconcile scattered updates and keep decisions under human control | A shared operations workflow with selective AI, validation and review | [Demo](https://seleneza.github.io/ai-operations-architecture/demo/) · [Case study](https://github.com/seleneza/ai-operations-architecture) |
+| Give managers a clear view of priorities and follow-up | Topic histories, expected actions and archives with local classification rules | [Demo](https://seleneza.github.io/local-operations-dashboard/demo/) · [Case study](https://github.com/seleneza/local-operations-dashboard) |
+| Simplify returns review and support planning within familiar tools | Consolidated Excel reporting, comparisons and an adoption-aware workflow | [Demo](https://seleneza.github.io/excel-returns-control/demo.html) · [Case study](https://github.com/seleneza/excel-returns-control) |
+| Bring information from different channels into a consistent workflow | Local collection with source traceability and a shared output format | [Case study](https://github.com/seleneza/local-information-hub) |
+| Keep an automated workflow visible and controllable remotely | Commands, alerts and scheduled reporting from a personal bot | [Demo](https://seleneza.github.io/telegram-operations/demo.html) · [Case study](https://github.com/seleneza/telegram-operations) |
+| Structure and deliver a complex automation project | A personal bot with data collection, checked selection, monitoring and recovery | [Demo](https://seleneza.github.io/bot-system-architecture/) · [Case study](https://github.com/seleneza/bot-system-architecture) |
 
 ## How I work
 
@@ -26,6 +29,11 @@ My work combines executive support, process improvement and hands-on implementat
 - **Keep costs visible.** Consider maintenance, external dependencies and paid usage alongside functionality.
 
 ## Results and evidence
+
+- **AI-assisted operations:** approximately **20% less time spent on operations**, reported from my own use.
+- **Returns management and automated order planning:** task duration reduced to **one quarter of the previous duration (75% less time)**, reported for the combined operational workflow. The Excel demo illustrates the inspected workbook components, not the full order-planning system.
+
+These time savings are owner-reported outcomes, not independent benchmarks of the fictional demos. No monetary savings are inferred from them.
 
 One operational result reported in my CV: product returns decreased from **28% to 21% across 10 boutiques**, while revenue grew **15%**, following the development of Excel/Power tracking and analysis tools. These results relate to the broader operational work; the fictional demo does not independently validate them or isolate the effect of one workbook.
 
